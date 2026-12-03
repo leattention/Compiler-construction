@@ -23,6 +23,5 @@ lex.yy.c: scanner.l parser.tab.h
 	$(CC) $(CFLAGS) -c $< -o $@
 
 clean:
- -f $(OBJS) parser.tab.c parser.tab.h lex.yy.c vypcomp vypcomp.exe out*.vc
-
+	rm -f $(OBJS) parser.tab.c parser.tab.h lex.yy.c vypcomp vypcomp.exe out*.vc
 .PHONY: all clean
